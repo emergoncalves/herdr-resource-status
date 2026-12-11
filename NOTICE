@@ -1,0 +1,11 @@
+Workspace Resources for Herdr
+
+Derived from the workspace-status mod (v0.1.16) distributed with Herdr.
+https://herdr.dev/
+
+The footer structure and monitor/branch/server icons originate from Herdr.
+The workspace CPU/RAM sampler, calculations, request recovery and standalone
+packaging were developed in Emerson Gonçalves's nvim configuration:
+https://github.com/emergoncalves/nvim
+
+Distributed under the Apache License, Version 2.0. See LICENSE.

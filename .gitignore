@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.d.ts
+jsconfig.json
+*.error
+.DS_Store
